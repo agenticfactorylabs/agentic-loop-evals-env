@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Managed by @agenticfactorylabs/loop@0.5.1. Source: payload/actions/refine/measure-issue-size/measure-issue-size.sh. Profile digest: acdbbb84a57f. Update with `software-factory update --force`; consumer edits may be overwritten.
+# Managed by @agenticfactorylabs/loop@0.5.1. Source: payload/actions/refine/measure-issue-size/measure-issue-size.sh. Profile digest: b5b3dca821a7. Update with `software-factory update --force`; consumer edits may be overwritten.
 #
 # How big is this issue? (feature 009 FR-019)
 #
