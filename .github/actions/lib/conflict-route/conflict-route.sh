@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Managed by @agenticfactorylabs/loop@0.5.1. Source: payload/actions/lib/conflict-route/conflict-route.sh. Profile digest: acdbbb84a57f. Update with `software-factory update --force`; consumer edits may be overwritten.
+# Managed by @agenticfactorylabs/loop@0.5.1. Source: payload/actions/lib/conflict-route/conflict-route.sh. Profile digest: b5b3dca821a7. Update with `software-factory update --force`; consumer edits may be overwritten.
 #
 # Where a bot pull request that conflicts with its base goes next, for the belt (incident I-105).
 # Sourced, never run.
