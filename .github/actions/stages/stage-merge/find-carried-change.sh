@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Managed by @agenticfactorylabs/loop@0.5.1. Source: payload/actions/stages/stage-merge/find-carried-change.sh. Profile digest: b5b3dca821a7. Update with `software-factory update --force`; consumer edits may be overwritten.
+# Managed by @software-factory-dev/loop@0.5.1. Source: payload/actions/stages/stage-merge/find-carried-change.sh. Profile digest: 57c905fffff4. Update with `software-factory update --force`; consumer edits may be overwritten.
 #
 # The change a pull request that closed on a stage carries (the router's stage-merge job,
 # FR-030, FR-031, FR-051).

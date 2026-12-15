@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Managed by @agenticfactorylabs/loop@0.5.1. Source: payload/actions/audit/audit-changed/audit-changed.sh. Profile digest: b5b3dca821a7. Update with `software-factory update --force`; consumer edits may be overwritten.
+# Managed by @software-factory-dev/loop@0.5.1. Source: payload/actions/audit/audit-changed/audit-changed.sh. Profile digest: 57c905fffff4. Update with `software-factory update --force`; consumer edits may be overwritten.
 #
 # Whether a scheduled code audit has anything new to read (feature 015 FR-037). The newest audit
 # report, open or closed, names the commit it read (`<!-- audited-at: <sha> -->`, written by
